@@ -42,3 +42,4 @@ dist/linux/*.deb
 *.db
 *git.json
 *openvpn*
+config.bat
